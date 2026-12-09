@@ -1,0 +1,33 @@
+# EKS cluster for the experiment (Methodology Step 7). Create:  eksctl create cluster -f aws\eks-cluster.yaml
+# Delete the SAME DAY:  eksctl delete cluster -f aws\eks-cluster.yaml
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+
+metadata:
+  name: cleanup-eks
+  region: eu-west-1            # Ireland
+  tags: {project: msc-thesis}
+
+vpc:
+  nat:
+    gateway: Disable           # nodes use public subnets, so no NAT gateway is needed (saves about $1 a day)
+
+iam:
+  withOIDC: true               # needed to give the EBS disk driver its permissions
+
+managedNodeGroups:
+- name: workers
+  instanceType: t3.medium      # 2 vCPU, 4 GB; up to 17 pods per node
+  desiredCapacity: 3           # 3 nodes: room for the ~25 test pods plus system pods
+  minSize: 3
+  maxSize: 3
+  volumeSize: 20
+  privateNetworking: false
+
+addons:
+- name: vpc-cni
+- name: coredns
+- name: kube-proxy
+- name: aws-ebs-csi-driver     # creates the EBS disks for PVCs
+  attachPolicyARNs:
+  - arn:aws:iam::aws:policy/service-role/AmazonEBSCSIDriverPolicy

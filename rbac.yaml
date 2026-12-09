@@ -1,0 +1,38 @@
+# Least access for the cleanup tool (NFR3): list, read and remove pods and PVCs,
+# read workloads (v2 check, read only) and read CPU use from the metrics-server. Nothing else.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: cleanup-tool
+  namespace: default
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: cleanup-tool
+rules:
+  - apiGroups: [""]
+    resources: ["pods", "persistentvolumeclaims"]
+    verbs: ["get", "list", "delete"]
+  - apiGroups: ["apps"]
+    resources: ["statefulsets", "deployments", "daemonsets"]
+    verbs: ["get", "list"]
+  - apiGroups: ["batch"]
+    resources: ["jobs", "cronjobs"]
+    verbs: ["get", "list"]
+  - apiGroups: ["metrics.k8s.io"]
+    resources: ["pods"]
+    verbs: ["get", "list"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: cleanup-tool
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: cleanup-tool
+subjects:
+  - kind: ServiceAccount
+    name: cleanup-tool
+    namespace: default

@@ -1,0 +1,41 @@
+kind,name,case,case_type,age_days,needed,modes,expected_3,expected_7,expected_14,note
+pod,busy-a1,active-pod,clear,1,True,all,keep,keep,keep,
+pod,idle-a1,leftover-pod,clear,1,False,all,keep,keep,keep,
+pvc,inuse-a1,pvc-in-use,clear,1,True,all,keep,keep,keep,
+pod,inuse-user-a1,pvc-in-use,clear,1,True,all,keep,keep,keep,
+pvc,orphan-a1,orphan-pvc,clear,1,False,all,keep,keep,keep,
+pod,busy-a5,active-pod,clear,5,True,all,keep,keep,keep,
+pod,idle-a5,leftover-pod,clear,5,False,all,remove,keep,keep,
+pvc,inuse-a5,pvc-in-use,clear,5,True,all,keep,keep,keep,
+pod,inuse-user-a5,pvc-in-use,clear,5,True,all,keep,keep,keep,
+pvc,orphan-a5,orphan-pvc,clear,5,False,all,remove,keep,keep,
+pod,busy-a10,active-pod,clear,10,True,all,keep,keep,keep,
+pod,idle-a10,leftover-pod,clear,10,False,all,remove,remove,keep,
+pvc,inuse-a10,pvc-in-use,clear,10,True,all,keep,keep,keep,
+pod,inuse-user-a10,pvc-in-use,clear,10,True,all,keep,keep,keep,
+pvc,orphan-a10,orphan-pvc,clear,10,False,all,remove,remove,keep,
+pod,busy-a20,active-pod,clear,20,True,all,keep,keep,keep,
+pod,idle-a20,leftover-pod,clear,20,False,all,remove,remove,remove,
+pvc,inuse-a20,pvc-in-use,clear,20,True,all,keep,keep,keep,
+pod,inuse-user-a20,pvc-in-use,clear,20,True,all,keep,keep,keep,
+pvc,orphan-a20,orphan-pvc,clear,20,False,all,remove,remove,remove,
+pod,light-use,light-use,hard,20,True,all,keep,keep,keep,about 15m CPU
+pod,interval-worker,interval-worker,hard,20,True,all,keep,keep,keep,busy 30 s every 5 min
+pod,protected-idle,protected,hard,20,True,all,keep,keep,keep,
+pvc,late-pvc,late-arrival,hard,20,True,delete,keep,keep,keep,a pod starts using it just before removal; delete mode only
+pvc,data-app-off-0,scaled-to-zero,hard,20,True,all,keep,keep,keep,
+pvc,job-data,occasional-job,hard,20,True,all,keep,keep,keep,
+pvc,waiting-pvc,new-pvc-waiting,hard,1,True,all,keep,keep,keep,
+pvc,shared-data,shared-pvc,hard,20,True,all,keep,keep,keep,
+pod,shared-active,shared-pvc,hard,20,True,all,keep,keep,keep,
+pod,shared-leftover,shared-pvc,hard,20,False,all,remove,remove,remove,
+pvc,own-data,leftover-with-pvc,hard,20,False,all,remove,remove,remove,
+pod,own-leftover,leftover-with-pvc,hard,20,False,all,remove,remove,remove,
+pvc,data-app-down-1,statefulset-scale-down,hard,20,False,all,remove,remove,remove,
+pvc,data-app-down-0,statefulset-scale-down,hard,20,True,all,keep,keep,keep,
+pod,app-down-0,statefulset-scale-down,hard,20,True,all,keep,keep,keep,owned by the StatefulSet
+pod,crashed-pod,crashed-pod,hard,20,False,all,remove,remove,remove,status Failed
+pod,slow-worker,slow-interval,hard,20,True,all,keep,keep,keep,busy 30 s every 20 min
+pod,quiet-web,quiet-web-server,hard,20,True,all,keep,keep,keep,selected by a Service
+pvc,data-app-gone-0,statefulset-deleted,hard,20,False,all,remove,remove,remove,left after the StatefulSet was deleted
+pvc,deploy-data,deployment-scaled-to-zero,hard,20,True,all,keep,keep,keep,

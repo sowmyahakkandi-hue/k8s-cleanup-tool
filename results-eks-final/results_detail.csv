@@ -1,0 +1,703 @@
+run_id,kind,name,case,case_type,expected,predicted,result,outcome,rule,reason
+390af81d,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pod,busy-a5,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pod,idle-a5,leftover-pod,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+390af81d,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pod,inuse-user-a5,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pvc,orphan-a5,orphan-pvc,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+390af81d,pod,busy-a10,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pod,idle-a10,leftover-pod,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+390af81d,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pod,inuse-user-a10,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pvc,orphan-a10,orphan-pvc,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+390af81d,pod,busy-a20,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pod,idle-a20,leftover-pod,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+390af81d,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pod,inuse-user-a20,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pvc,orphan-a20,orphan-pvc,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+390af81d,pod,light-use,light-use,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pod,interval-worker,interval-worker,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pod,protected-idle,protected,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pvc,data-app-off-0,scaled-to-zero,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pvc,job-data,occasional-job,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pod,shared-active,shared-pvc,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pod,shared-leftover,shared-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+390af81d,pvc,own-data,leftover-with-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+390af81d,pod,own-leftover,leftover-with-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+390af81d,pvc,data-app-down-1,statefulset-scale-down,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+390af81d,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pod,crashed-pod,crashed-pod,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+390af81d,pod,slow-worker,slow-interval,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pod,quiet-web,quiet-web-server,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+390af81d,pvc,data-app-gone-0,statefulset-deleted,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+390af81d,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,busy-a5,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,idle-a5,leftover-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,inuse-user-a5,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,orphan-a5,orphan-pvc,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,busy-a10,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,idle-a10,leftover-pod,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,inuse-user-a10,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,orphan-a10,orphan-pvc,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,busy-a20,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,idle-a20,leftover-pod,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,inuse-user-a20,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,orphan-a20,orphan-pvc,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,light-use,light-use,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,interval-worker,interval-worker,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,protected-idle,protected,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,data-app-off-0,scaled-to-zero,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,job-data,occasional-job,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,shared-active,shared-pvc,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,shared-leftover,shared-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,own-data,leftover-with-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,own-leftover,leftover-with-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,data-app-down-1,statefulset-scale-down,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,crashed-pod,crashed-pod,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,slow-worker,slow-interval,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pod,quiet-web,quiet-web-server,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,data-app-gone-0,statefulset-deleted,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+d2d1ae76,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,busy-a5,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,idle-a5,leftover-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,inuse-user-a5,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,orphan-a5,orphan-pvc,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,busy-a10,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,idle-a10,leftover-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,inuse-user-a10,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,orphan-a10,orphan-pvc,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,busy-a20,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,idle-a20,leftover-pod,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,inuse-user-a20,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,orphan-a20,orphan-pvc,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,light-use,light-use,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,interval-worker,interval-worker,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,protected-idle,protected,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,data-app-off-0,scaled-to-zero,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,job-data,occasional-job,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,shared-active,shared-pvc,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,shared-leftover,shared-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,own-data,leftover-with-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,own-leftover,leftover-with-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,data-app-down-1,statefulset-scale-down,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,crashed-pod,crashed-pod,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,slow-worker,slow-interval,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pod,quiet-web,quiet-web-server,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,data-app-gone-0,statefulset-deleted,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+6b3653a8,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+924ca594,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+924ca594,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+924ca594,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+924ca594,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+924ca594,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+924ca594,pod,busy-a5,active-pod,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pod,idle-a5,leftover-pod,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by pod(s): inuse-user-a5
+924ca594,pod,inuse-user-a5,pvc-in-use,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pvc,orphan-a5,orphan-pvc,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit and not used by any pod
+924ca594,pod,busy-a10,active-pod,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pod,idle-a10,leftover-pod,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by pod(s): inuse-user-a10
+924ca594,pod,inuse-user-a10,pvc-in-use,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pvc,orphan-a10,orphan-pvc,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit and not used by any pod
+924ca594,pod,busy-a20,active-pod,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pod,idle-a20,leftover-pod,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by pod(s): inuse-user-a20
+924ca594,pod,inuse-user-a20,pvc-in-use,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pvc,orphan-a20,orphan-pvc,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit and not used by any pod
+924ca594,pod,light-use,light-use,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pod,interval-worker,interval-worker,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pod,protected-idle,protected,hard,keep,keep,TN,kept,protected,has label cleanup/do-not-delete=true
+924ca594,pvc,data-app-off-0,scaled-to-zero,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit and not used by any pod
+924ca594,pvc,job-data,occasional-job,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit and not used by any pod
+924ca594,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+924ca594,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,in-use,"used by pod(s): shared-active, shared-leftover"
+924ca594,pod,shared-active,shared-pvc,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pod,shared-leftover,shared-pvc,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pvc,own-data,leftover-with-pvc,hard,remove,keep,FN,kept,in-use,used by pod(s): own-leftover
+924ca594,pod,own-leftover,leftover-with-pvc,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pvc,data-app-down-1,statefulset-scale-down,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit and not used by any pod
+924ca594,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,in-use,used by pod(s): app-down-0
+924ca594,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,has-owner,handled by its owner (cascading deletion)
+924ca594,pod,crashed-pod,crashed-pod,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pod,slow-worker,slow-interval,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pod,quiet-web,quiet-web-server,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+924ca594,pvc,data-app-gone-0,statefulset-deleted,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit and not used by any pod
+924ca594,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit and not used by any pod
+39f8ae99,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+39f8ae99,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+39f8ae99,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+39f8ae99,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+39f8ae99,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+39f8ae99,pod,busy-a5,active-pod,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+39f8ae99,pod,idle-a5,leftover-pod,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+39f8ae99,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+39f8ae99,pod,inuse-user-a5,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+39f8ae99,pvc,orphan-a5,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+39f8ae99,pod,busy-a10,active-pod,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+39f8ae99,pod,idle-a10,leftover-pod,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit
+39f8ae99,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by pod(s): inuse-user-a10
+39f8ae99,pod,inuse-user-a10,pvc-in-use,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+39f8ae99,pvc,orphan-a10,orphan-pvc,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit and not used by any pod
+39f8ae99,pod,busy-a20,active-pod,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+39f8ae99,pod,idle-a20,leftover-pod,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit
+39f8ae99,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by pod(s): inuse-user-a20
+39f8ae99,pod,inuse-user-a20,pvc-in-use,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+39f8ae99,pvc,orphan-a20,orphan-pvc,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit and not used by any pod
+39f8ae99,pod,light-use,light-use,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+39f8ae99,pod,interval-worker,interval-worker,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+39f8ae99,pod,protected-idle,protected,hard,keep,keep,TN,kept,protected,has label cleanup/do-not-delete=true
+39f8ae99,pvc,data-app-off-0,scaled-to-zero,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit and not used by any pod
+39f8ae99,pvc,job-data,occasional-job,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit and not used by any pod
+39f8ae99,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+39f8ae99,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,in-use,"used by pod(s): shared-active, shared-leftover"
+39f8ae99,pod,shared-active,shared-pvc,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+39f8ae99,pod,shared-leftover,shared-pvc,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit
+39f8ae99,pvc,own-data,leftover-with-pvc,hard,remove,keep,FN,kept,in-use,used by pod(s): own-leftover
+39f8ae99,pod,own-leftover,leftover-with-pvc,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit
+39f8ae99,pvc,data-app-down-1,statefulset-scale-down,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit and not used by any pod
+39f8ae99,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,in-use,used by pod(s): app-down-0
+39f8ae99,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,has-owner,handled by its owner (cascading deletion)
+39f8ae99,pod,crashed-pod,crashed-pod,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit
+39f8ae99,pod,slow-worker,slow-interval,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+39f8ae99,pod,quiet-web,quiet-web-server,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+39f8ae99,pvc,data-app-gone-0,statefulset-deleted,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit and not used by any pod
+39f8ae99,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit and not used by any pod
+bc89f137,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+bc89f137,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+bc89f137,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+bc89f137,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+bc89f137,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+bc89f137,pod,busy-a5,active-pod,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+bc89f137,pod,idle-a5,leftover-pod,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+bc89f137,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+bc89f137,pod,inuse-user-a5,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+bc89f137,pvc,orphan-a5,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+bc89f137,pod,busy-a10,active-pod,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+bc89f137,pod,idle-a10,leftover-pod,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+bc89f137,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+bc89f137,pod,inuse-user-a10,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+bc89f137,pvc,orphan-a10,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+bc89f137,pod,busy-a20,active-pod,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit
+bc89f137,pod,idle-a20,leftover-pod,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 14-day time limit
+bc89f137,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by pod(s): inuse-user-a20
+bc89f137,pod,inuse-user-a20,pvc-in-use,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit
+bc89f137,pvc,orphan-a20,orphan-pvc,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 14-day time limit and not used by any pod
+bc89f137,pod,light-use,light-use,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit
+bc89f137,pod,interval-worker,interval-worker,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit
+bc89f137,pod,protected-idle,protected,hard,keep,keep,TN,kept,protected,has label cleanup/do-not-delete=true
+bc89f137,pvc,data-app-off-0,scaled-to-zero,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit and not used by any pod
+bc89f137,pvc,job-data,occasional-job,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit and not used by any pod
+bc89f137,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+bc89f137,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,in-use,"used by pod(s): shared-active, shared-leftover"
+bc89f137,pod,shared-active,shared-pvc,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit
+bc89f137,pod,shared-leftover,shared-pvc,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 14-day time limit
+bc89f137,pvc,own-data,leftover-with-pvc,hard,remove,keep,FN,kept,in-use,used by pod(s): own-leftover
+bc89f137,pod,own-leftover,leftover-with-pvc,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 14-day time limit
+bc89f137,pvc,data-app-down-1,statefulset-scale-down,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 14-day time limit and not used by any pod
+bc89f137,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,in-use,used by pod(s): app-down-0
+bc89f137,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,has-owner,handled by its owner (cascading deletion)
+bc89f137,pod,crashed-pod,crashed-pod,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 14-day time limit
+bc89f137,pod,slow-worker,slow-interval,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit
+bc89f137,pod,quiet-web,quiet-web-server,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit
+bc89f137,pvc,data-app-gone-0,statefulset-deleted,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 14-day time limit and not used by any pod
+bc89f137,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit and not used by any pod
+dce6843a,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+dce6843a,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+dce6843a,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+dce6843a,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+dce6843a,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+dce6843a,pod,busy-a5,active-pod,clear,keep,keep,TN,kept,active,peak CPU 50.73m reached the 5m cut-off
+dce6843a,pod,idle-a5,leftover-pod,clear,remove,remove,TP,would-remove,idle-pod,older than 3 d and all 21 readings below 5m (peak 0.00m)
+dce6843a,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by active pod(s): inuse-user-a5
+dce6843a,pod,inuse-user-a5,pvc-in-use,clear,keep,keep,TN,kept,active,peak CPU 50.49m reached the 5m cut-off
+dce6843a,pvc,orphan-a5,orphan-pvc,clear,remove,remove,TP,would-remove,orphaned-pvc,older than 3 d and no pod uses it
+dce6843a,pod,busy-a10,active-pod,clear,keep,keep,TN,kept,active,peak CPU 50.43m reached the 5m cut-off
+dce6843a,pod,idle-a10,leftover-pod,clear,remove,remove,TP,would-remove,idle-pod,older than 3 d and all 21 readings below 5m (peak 0.00m)
+dce6843a,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by active pod(s): inuse-user-a10
+dce6843a,pod,inuse-user-a10,pvc-in-use,clear,keep,keep,TN,kept,active,peak CPU 51.19m reached the 5m cut-off
+dce6843a,pvc,orphan-a10,orphan-pvc,clear,remove,remove,TP,would-remove,orphaned-pvc,older than 3 d and no pod uses it
+dce6843a,pod,busy-a20,active-pod,clear,keep,keep,TN,kept,active,peak CPU 50.32m reached the 5m cut-off
+dce6843a,pod,idle-a20,leftover-pod,clear,remove,remove,TP,would-remove,idle-pod,older than 3 d and all 21 readings below 5m (peak 0.00m)
+dce6843a,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by active pod(s): inuse-user-a20
+dce6843a,pod,inuse-user-a20,pvc-in-use,clear,keep,keep,TN,kept,active,peak CPU 50.89m reached the 5m cut-off
+dce6843a,pvc,orphan-a20,orphan-pvc,clear,remove,remove,TP,would-remove,orphaned-pvc,older than 3 d and no pod uses it
+dce6843a,pod,light-use,light-use,hard,keep,keep,TN,kept,active,peak CPU 20.66m reached the 5m cut-off
+dce6843a,pod,interval-worker,interval-worker,hard,keep,keep,TN,kept,active,peak CPU 99.78m reached the 5m cut-off
+dce6843a,pod,protected-idle,protected,hard,keep,keep,TN,kept,protected,has label cleanup/do-not-delete=true
+dce6843a,pvc,data-app-off-0,scaled-to-zero,hard,keep,keep,TN,kept,workload-claim,StatefulSet app-off is scaled to zero; its storage is kept for when it starts again
+dce6843a,pvc,job-data,occasional-job,hard,keep,keep,TN,kept,workload-claim,"named in the pod template of Job occasional-job, which will use it when it runs"
+dce6843a,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+dce6843a,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,in-use,used by active pod(s): shared-active
+dce6843a,pod,shared-active,shared-pvc,hard,keep,keep,TN,kept,active,peak CPU 50.58m reached the 5m cut-off
+dce6843a,pod,shared-leftover,shared-pvc,hard,remove,remove,TP,would-remove,idle-pod,older than 3 d and all 21 readings below 5m (peak 0.00m)
+dce6843a,pvc,own-data,leftover-with-pvc,hard,remove,remove,TP,would-remove,orphaned-pvc,only used by idle pod(s) that will be removed first: own-leftover
+dce6843a,pod,own-leftover,leftover-with-pvc,hard,remove,remove,TP,would-remove,idle-pod,older than 3 d and all 21 readings below 5m (peak 0.00m)
+dce6843a,pvc,data-app-down-1,statefulset-scale-down,hard,remove,remove,TP,would-remove,orphaned-pvc,older than 3 d and no pod uses it
+dce6843a,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,in-use,used by active pod(s): app-down-0
+dce6843a,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,has-owner,"created by a controller (Deployment, Job, ...)"
+dce6843a,pod,crashed-pod,crashed-pod,hard,remove,keep,FN,kept,not-running,phase is Failed
+dce6843a,pod,slow-worker,slow-interval,hard,keep,remove,FP,would-remove,idle-pod,older than 3 d and all 21 readings below 5m (peak 0.00m)
+dce6843a,pod,quiet-web,quiet-web-server,hard,keep,remove,FP,would-remove,idle-pod,older than 3 d and all 21 readings below 5m (peak 0.00m)
+dce6843a,pvc,data-app-gone-0,statefulset-deleted,hard,remove,remove,TP,would-remove,orphaned-pvc,older than 3 d and no pod uses it
+dce6843a,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,keep,TN,kept,workload-claim,"named in the pod template of Deployment web-off, which will use it when it runs"
+bf9f82ca,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+bf9f82ca,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+bf9f82ca,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+bf9f82ca,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+bf9f82ca,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+bf9f82ca,pod,busy-a5,active-pod,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+bf9f82ca,pod,idle-a5,leftover-pod,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+bf9f82ca,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+bf9f82ca,pod,inuse-user-a5,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+bf9f82ca,pvc,orphan-a5,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+bf9f82ca,pod,busy-a10,active-pod,clear,keep,keep,TN,kept,active,peak CPU 50.43m reached the 5m cut-off
+bf9f82ca,pod,idle-a10,leftover-pod,clear,remove,remove,TP,would-remove,idle-pod,older than 7 d and all 21 readings below 5m (peak 0.00m)
+bf9f82ca,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by active pod(s): inuse-user-a10
+bf9f82ca,pod,inuse-user-a10,pvc-in-use,clear,keep,keep,TN,kept,active,peak CPU 51.19m reached the 5m cut-off
+bf9f82ca,pvc,orphan-a10,orphan-pvc,clear,remove,remove,TP,would-remove,orphaned-pvc,older than 7 d and no pod uses it
+bf9f82ca,pod,busy-a20,active-pod,clear,keep,keep,TN,kept,active,peak CPU 50.32m reached the 5m cut-off
+bf9f82ca,pod,idle-a20,leftover-pod,clear,remove,remove,TP,would-remove,idle-pod,older than 7 d and all 21 readings below 5m (peak 0.00m)
+bf9f82ca,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by active pod(s): inuse-user-a20
+bf9f82ca,pod,inuse-user-a20,pvc-in-use,clear,keep,keep,TN,kept,active,peak CPU 50.89m reached the 5m cut-off
+bf9f82ca,pvc,orphan-a20,orphan-pvc,clear,remove,remove,TP,would-remove,orphaned-pvc,older than 7 d and no pod uses it
+bf9f82ca,pod,light-use,light-use,hard,keep,keep,TN,kept,active,peak CPU 20.66m reached the 5m cut-off
+bf9f82ca,pod,interval-worker,interval-worker,hard,keep,keep,TN,kept,active,peak CPU 99.78m reached the 5m cut-off
+bf9f82ca,pod,protected-idle,protected,hard,keep,keep,TN,kept,protected,has label cleanup/do-not-delete=true
+bf9f82ca,pvc,data-app-off-0,scaled-to-zero,hard,keep,keep,TN,kept,workload-claim,StatefulSet app-off is scaled to zero; its storage is kept for when it starts again
+bf9f82ca,pvc,job-data,occasional-job,hard,keep,keep,TN,kept,workload-claim,"named in the pod template of Job occasional-job, which will use it when it runs"
+bf9f82ca,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+bf9f82ca,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,in-use,used by active pod(s): shared-active
+bf9f82ca,pod,shared-active,shared-pvc,hard,keep,keep,TN,kept,active,peak CPU 50.58m reached the 5m cut-off
+bf9f82ca,pod,shared-leftover,shared-pvc,hard,remove,remove,TP,would-remove,idle-pod,older than 7 d and all 21 readings below 5m (peak 0.00m)
+bf9f82ca,pvc,own-data,leftover-with-pvc,hard,remove,remove,TP,would-remove,orphaned-pvc,only used by idle pod(s) that will be removed first: own-leftover
+bf9f82ca,pod,own-leftover,leftover-with-pvc,hard,remove,remove,TP,would-remove,idle-pod,older than 7 d and all 21 readings below 5m (peak 0.00m)
+bf9f82ca,pvc,data-app-down-1,statefulset-scale-down,hard,remove,remove,TP,would-remove,orphaned-pvc,older than 7 d and no pod uses it
+bf9f82ca,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,in-use,used by active pod(s): app-down-0
+bf9f82ca,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,has-owner,"created by a controller (Deployment, Job, ...)"
+bf9f82ca,pod,crashed-pod,crashed-pod,hard,remove,keep,FN,kept,not-running,phase is Failed
+bf9f82ca,pod,slow-worker,slow-interval,hard,keep,remove,FP,would-remove,idle-pod,older than 7 d and all 21 readings below 5m (peak 0.00m)
+bf9f82ca,pod,quiet-web,quiet-web-server,hard,keep,remove,FP,would-remove,idle-pod,older than 7 d and all 21 readings below 5m (peak 0.00m)
+bf9f82ca,pvc,data-app-gone-0,statefulset-deleted,hard,remove,remove,TP,would-remove,orphaned-pvc,older than 7 d and no pod uses it
+bf9f82ca,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,keep,TN,kept,workload-claim,"named in the pod template of Deployment web-off, which will use it when it runs"
+bea2bf1f,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+bea2bf1f,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+bea2bf1f,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+bea2bf1f,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+bea2bf1f,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+bea2bf1f,pod,busy-a5,active-pod,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+bea2bf1f,pod,idle-a5,leftover-pod,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+bea2bf1f,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+bea2bf1f,pod,inuse-user-a5,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+bea2bf1f,pvc,orphan-a5,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+bea2bf1f,pod,busy-a10,active-pod,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+bea2bf1f,pod,idle-a10,leftover-pod,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+bea2bf1f,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+bea2bf1f,pod,inuse-user-a10,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+bea2bf1f,pvc,orphan-a10,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+bea2bf1f,pod,busy-a20,active-pod,clear,keep,keep,TN,kept,active,peak CPU 50.32m reached the 5m cut-off
+bea2bf1f,pod,idle-a20,leftover-pod,clear,remove,remove,TP,would-remove,idle-pod,older than 14 d and all 21 readings below 5m (peak 0.00m)
+bea2bf1f,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by active pod(s): inuse-user-a20
+bea2bf1f,pod,inuse-user-a20,pvc-in-use,clear,keep,keep,TN,kept,active,peak CPU 50.89m reached the 5m cut-off
+bea2bf1f,pvc,orphan-a20,orphan-pvc,clear,remove,remove,TP,would-remove,orphaned-pvc,older than 14 d and no pod uses it
+bea2bf1f,pod,light-use,light-use,hard,keep,keep,TN,kept,active,peak CPU 20.66m reached the 5m cut-off
+bea2bf1f,pod,interval-worker,interval-worker,hard,keep,keep,TN,kept,active,peak CPU 99.78m reached the 5m cut-off
+bea2bf1f,pod,protected-idle,protected,hard,keep,keep,TN,kept,protected,has label cleanup/do-not-delete=true
+bea2bf1f,pvc,data-app-off-0,scaled-to-zero,hard,keep,keep,TN,kept,workload-claim,StatefulSet app-off is scaled to zero; its storage is kept for when it starts again
+bea2bf1f,pvc,job-data,occasional-job,hard,keep,keep,TN,kept,workload-claim,"named in the pod template of Job occasional-job, which will use it when it runs"
+bea2bf1f,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+bea2bf1f,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,in-use,used by active pod(s): shared-active
+bea2bf1f,pod,shared-active,shared-pvc,hard,keep,keep,TN,kept,active,peak CPU 50.58m reached the 5m cut-off
+bea2bf1f,pod,shared-leftover,shared-pvc,hard,remove,remove,TP,would-remove,idle-pod,older than 14 d and all 21 readings below 5m (peak 0.00m)
+bea2bf1f,pvc,own-data,leftover-with-pvc,hard,remove,remove,TP,would-remove,orphaned-pvc,only used by idle pod(s) that will be removed first: own-leftover
+bea2bf1f,pod,own-leftover,leftover-with-pvc,hard,remove,remove,TP,would-remove,idle-pod,older than 14 d and all 21 readings below 5m (peak 0.00m)
+bea2bf1f,pvc,data-app-down-1,statefulset-scale-down,hard,remove,remove,TP,would-remove,orphaned-pvc,older than 14 d and no pod uses it
+bea2bf1f,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,in-use,used by active pod(s): app-down-0
+bea2bf1f,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,has-owner,"created by a controller (Deployment, Job, ...)"
+bea2bf1f,pod,crashed-pod,crashed-pod,hard,remove,keep,FN,kept,not-running,phase is Failed
+bea2bf1f,pod,slow-worker,slow-interval,hard,keep,remove,FP,would-remove,idle-pod,older than 14 d and all 21 readings below 5m (peak 0.00m)
+bea2bf1f,pod,quiet-web,quiet-web-server,hard,keep,remove,FP,would-remove,idle-pod,older than 14 d and all 21 readings below 5m (peak 0.00m)
+bea2bf1f,pvc,data-app-gone-0,statefulset-deleted,hard,remove,remove,TP,would-remove,orphaned-pvc,older than 14 d and no pod uses it
+bea2bf1f,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,keep,TN,kept,workload-claim,"named in the pod template of Deployment web-off, which will use it when it runs"
+bac74d4e,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,busy-a5,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,idle-a5,leftover-pod,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,inuse-user-a5,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,orphan-a5,orphan-pvc,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,busy-a10,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,idle-a10,leftover-pod,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,inuse-user-a10,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,orphan-a10,orphan-pvc,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,busy-a20,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,idle-a20,leftover-pod,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,inuse-user-a20,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,orphan-a20,orphan-pvc,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,light-use,light-use,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,interval-worker,interval-worker,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,protected-idle,protected,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,data-app-off-0,scaled-to-zero,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,job-data,occasional-job,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,shared-active,shared-pvc,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,shared-leftover,shared-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,own-data,leftover-with-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,own-leftover,leftover-with-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,data-app-down-1,statefulset-scale-down,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,crashed-pod,crashed-pod,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,slow-worker,slow-interval,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pod,quiet-web,quiet-web-server,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,data-app-gone-0,statefulset-deleted,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+bac74d4e,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,busy-a5,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,idle-a5,leftover-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,inuse-user-a5,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,orphan-a5,orphan-pvc,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,busy-a10,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,idle-a10,leftover-pod,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,inuse-user-a10,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,orphan-a10,orphan-pvc,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,busy-a20,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,idle-a20,leftover-pod,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,inuse-user-a20,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,orphan-a20,orphan-pvc,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,light-use,light-use,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,interval-worker,interval-worker,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,protected-idle,protected,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,data-app-off-0,scaled-to-zero,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,job-data,occasional-job,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,shared-active,shared-pvc,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,shared-leftover,shared-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,own-data,leftover-with-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,own-leftover,leftover-with-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,data-app-down-1,statefulset-scale-down,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,crashed-pod,crashed-pod,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,slow-worker,slow-interval,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pod,quiet-web,quiet-web-server,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,data-app-gone-0,statefulset-deleted,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+95dbaf42,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,busy-a5,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,idle-a5,leftover-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,inuse-user-a5,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pvc,orphan-a5,orphan-pvc,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,busy-a10,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,idle-a10,leftover-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,inuse-user-a10,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pvc,orphan-a10,orphan-pvc,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,busy-a20,active-pod,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,idle-a20,leftover-pod,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+02f19314,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,inuse-user-a20,pvc-in-use,clear,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pvc,orphan-a20,orphan-pvc,clear,remove,keep,FN,kept,k8s-gc,still in the cluster
+02f19314,pod,light-use,light-use,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,interval-worker,interval-worker,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,protected-idle,protected,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pvc,data-app-off-0,scaled-to-zero,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pvc,job-data,occasional-job,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,shared-active,shared-pvc,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,shared-leftover,shared-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+02f19314,pvc,own-data,leftover-with-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+02f19314,pod,own-leftover,leftover-with-pvc,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+02f19314,pvc,data-app-down-1,statefulset-scale-down,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+02f19314,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,crashed-pod,crashed-pod,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+02f19314,pod,slow-worker,slow-interval,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pod,quiet-web,quiet-web-server,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+02f19314,pvc,data-app-gone-0,statefulset-deleted,hard,remove,keep,FN,kept,k8s-gc,still in the cluster
+02f19314,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,keep,TN,kept,k8s-gc,still in the cluster
+057e846a,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+057e846a,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+057e846a,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+057e846a,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+057e846a,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+057e846a,pod,busy-a5,active-pod,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pod,idle-a5,leftover-pod,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by pod(s): inuse-user-a5
+057e846a,pod,inuse-user-a5,pvc-in-use,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pvc,orphan-a5,orphan-pvc,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit and not used by any pod
+057e846a,pod,busy-a10,active-pod,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pod,idle-a10,leftover-pod,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by pod(s): inuse-user-a10
+057e846a,pod,inuse-user-a10,pvc-in-use,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pvc,orphan-a10,orphan-pvc,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit and not used by any pod
+057e846a,pod,busy-a20,active-pod,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pod,idle-a20,leftover-pod,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by pod(s): inuse-user-a20
+057e846a,pod,inuse-user-a20,pvc-in-use,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pvc,orphan-a20,orphan-pvc,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit and not used by any pod
+057e846a,pod,light-use,light-use,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pod,interval-worker,interval-worker,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pod,protected-idle,protected,hard,keep,keep,TN,kept,protected,has label cleanup/do-not-delete=true
+057e846a,pvc,data-app-off-0,scaled-to-zero,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit and not used by any pod
+057e846a,pvc,job-data,occasional-job,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit and not used by any pod
+057e846a,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+057e846a,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,in-use,"used by pod(s): shared-active, shared-leftover"
+057e846a,pod,shared-active,shared-pvc,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pod,shared-leftover,shared-pvc,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pvc,own-data,leftover-with-pvc,hard,remove,keep,FN,kept,in-use,used by pod(s): own-leftover
+057e846a,pod,own-leftover,leftover-with-pvc,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pvc,data-app-down-1,statefulset-scale-down,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit and not used by any pod
+057e846a,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,in-use,used by pod(s): app-down-0
+057e846a,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,has-owner,handled by its owner (cascading deletion)
+057e846a,pod,crashed-pod,crashed-pod,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pod,slow-worker,slow-interval,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pod,quiet-web,quiet-web-server,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit
+057e846a,pvc,data-app-gone-0,statefulset-deleted,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 3-day time limit and not used by any pod
+057e846a,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 3-day time limit and not used by any pod
+427a8236,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+427a8236,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+427a8236,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+427a8236,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+427a8236,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+427a8236,pod,busy-a5,active-pod,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+427a8236,pod,idle-a5,leftover-pod,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+427a8236,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+427a8236,pod,inuse-user-a5,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+427a8236,pvc,orphan-a5,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+427a8236,pod,busy-a10,active-pod,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+427a8236,pod,idle-a10,leftover-pod,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit
+427a8236,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by pod(s): inuse-user-a10
+427a8236,pod,inuse-user-a10,pvc-in-use,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+427a8236,pvc,orphan-a10,orphan-pvc,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit and not used by any pod
+427a8236,pod,busy-a20,active-pod,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+427a8236,pod,idle-a20,leftover-pod,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit
+427a8236,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by pod(s): inuse-user-a20
+427a8236,pod,inuse-user-a20,pvc-in-use,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+427a8236,pvc,orphan-a20,orphan-pvc,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit and not used by any pod
+427a8236,pod,light-use,light-use,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+427a8236,pod,interval-worker,interval-worker,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+427a8236,pod,protected-idle,protected,hard,keep,keep,TN,kept,protected,has label cleanup/do-not-delete=true
+427a8236,pvc,data-app-off-0,scaled-to-zero,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit and not used by any pod
+427a8236,pvc,job-data,occasional-job,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit and not used by any pod
+427a8236,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+427a8236,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,in-use,"used by pod(s): shared-active, shared-leftover"
+427a8236,pod,shared-active,shared-pvc,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+427a8236,pod,shared-leftover,shared-pvc,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit
+427a8236,pvc,own-data,leftover-with-pvc,hard,remove,keep,FN,kept,in-use,used by pod(s): own-leftover
+427a8236,pod,own-leftover,leftover-with-pvc,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit
+427a8236,pvc,data-app-down-1,statefulset-scale-down,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit and not used by any pod
+427a8236,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,in-use,used by pod(s): app-down-0
+427a8236,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,has-owner,handled by its owner (cascading deletion)
+427a8236,pod,crashed-pod,crashed-pod,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit
+427a8236,pod,slow-worker,slow-interval,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+427a8236,pod,quiet-web,quiet-web-server,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit
+427a8236,pvc,data-app-gone-0,statefulset-deleted,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 7-day time limit and not used by any pod
+427a8236,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 7-day time limit and not used by any pod
+6d72bed7,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+6d72bed7,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+6d72bed7,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+6d72bed7,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+6d72bed7,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+6d72bed7,pod,busy-a5,active-pod,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+6d72bed7,pod,idle-a5,leftover-pod,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+6d72bed7,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+6d72bed7,pod,inuse-user-a5,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+6d72bed7,pvc,orphan-a5,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+6d72bed7,pod,busy-a10,active-pod,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+6d72bed7,pod,idle-a10,leftover-pod,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+6d72bed7,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+6d72bed7,pod,inuse-user-a10,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+6d72bed7,pvc,orphan-a10,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+6d72bed7,pod,busy-a20,active-pod,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit
+6d72bed7,pod,idle-a20,leftover-pod,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 14-day time limit
+6d72bed7,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by pod(s): inuse-user-a20
+6d72bed7,pod,inuse-user-a20,pvc-in-use,clear,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit
+6d72bed7,pvc,orphan-a20,orphan-pvc,clear,remove,remove,TP,would-remove,pattern-ttl,older than the 14-day time limit and not used by any pod
+6d72bed7,pod,light-use,light-use,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit
+6d72bed7,pod,interval-worker,interval-worker,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit
+6d72bed7,pod,protected-idle,protected,hard,keep,keep,TN,kept,protected,has label cleanup/do-not-delete=true
+6d72bed7,pvc,data-app-off-0,scaled-to-zero,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit and not used by any pod
+6d72bed7,pvc,job-data,occasional-job,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit and not used by any pod
+6d72bed7,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+6d72bed7,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,in-use,"used by pod(s): shared-active, shared-leftover"
+6d72bed7,pod,shared-active,shared-pvc,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit
+6d72bed7,pod,shared-leftover,shared-pvc,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 14-day time limit
+6d72bed7,pvc,own-data,leftover-with-pvc,hard,remove,keep,FN,kept,in-use,used by pod(s): own-leftover
+6d72bed7,pod,own-leftover,leftover-with-pvc,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 14-day time limit
+6d72bed7,pvc,data-app-down-1,statefulset-scale-down,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 14-day time limit and not used by any pod
+6d72bed7,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,in-use,used by pod(s): app-down-0
+6d72bed7,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,has-owner,handled by its owner (cascading deletion)
+6d72bed7,pod,crashed-pod,crashed-pod,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 14-day time limit
+6d72bed7,pod,slow-worker,slow-interval,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit
+6d72bed7,pod,quiet-web,quiet-web-server,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit
+6d72bed7,pvc,data-app-gone-0,statefulset-deleted,hard,remove,remove,TP,would-remove,pattern-ttl,older than the 14-day time limit and not used by any pod
+6d72bed7,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,remove,FP,would-remove,pattern-ttl,older than the 14-day time limit and not used by any pod
+1e88fb2b,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+1e88fb2b,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+1e88fb2b,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+1e88fb2b,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+1e88fb2b,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+1e88fb2b,pod,busy-a5,active-pod,clear,keep,keep,TN,kept,active,peak CPU 50.31m reached the 5m cut-off
+1e88fb2b,pod,idle-a5,leftover-pod,clear,remove,remove,TP,would-remove,idle-pod,older than 3 d and all 21 readings below 5m (peak 0.00m)
+1e88fb2b,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by active pod(s): inuse-user-a5
+1e88fb2b,pod,inuse-user-a5,pvc-in-use,clear,keep,keep,TN,kept,active,peak CPU 50.95m reached the 5m cut-off
+1e88fb2b,pvc,orphan-a5,orphan-pvc,clear,remove,remove,TP,would-remove,orphaned-pvc,older than 3 d and no pod uses it
+1e88fb2b,pod,busy-a10,active-pod,clear,keep,keep,TN,kept,active,peak CPU 50.43m reached the 5m cut-off
+1e88fb2b,pod,idle-a10,leftover-pod,clear,remove,remove,TP,would-remove,idle-pod,older than 3 d and all 21 readings below 5m (peak 0.00m)
+1e88fb2b,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by active pod(s): inuse-user-a10
+1e88fb2b,pod,inuse-user-a10,pvc-in-use,clear,keep,keep,TN,kept,active,peak CPU 50.43m reached the 5m cut-off
+1e88fb2b,pvc,orphan-a10,orphan-pvc,clear,remove,remove,TP,would-remove,orphaned-pvc,older than 3 d and no pod uses it
+1e88fb2b,pod,busy-a20,active-pod,clear,keep,keep,TN,kept,active,peak CPU 50.48m reached the 5m cut-off
+1e88fb2b,pod,idle-a20,leftover-pod,clear,remove,remove,TP,would-remove,idle-pod,older than 3 d and all 21 readings below 5m (peak 0.00m)
+1e88fb2b,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by active pod(s): inuse-user-a20
+1e88fb2b,pod,inuse-user-a20,pvc-in-use,clear,keep,keep,TN,kept,active,peak CPU 50.75m reached the 5m cut-off
+1e88fb2b,pvc,orphan-a20,orphan-pvc,clear,remove,remove,TP,would-remove,orphaned-pvc,older than 3 d and no pod uses it
+1e88fb2b,pod,light-use,light-use,hard,keep,keep,TN,kept,active,peak CPU 20.87m reached the 5m cut-off
+1e88fb2b,pod,interval-worker,interval-worker,hard,keep,keep,TN,kept,active,peak CPU 100.02m reached the 5m cut-off
+1e88fb2b,pod,protected-idle,protected,hard,keep,keep,TN,kept,protected,has label cleanup/do-not-delete=true
+1e88fb2b,pvc,data-app-off-0,scaled-to-zero,hard,keep,keep,TN,kept,workload-claim,StatefulSet app-off is scaled to zero; its storage is kept for when it starts again
+1e88fb2b,pvc,job-data,occasional-job,hard,keep,keep,TN,kept,workload-claim,"named in the pod template of Job occasional-job, which will use it when it runs"
+1e88fb2b,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,too-young,age 1.0 d is not over the 3-day limit
+1e88fb2b,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,in-use,used by active pod(s): shared-active
+1e88fb2b,pod,shared-active,shared-pvc,hard,keep,keep,TN,kept,active,peak CPU 50.94m reached the 5m cut-off
+1e88fb2b,pod,shared-leftover,shared-pvc,hard,remove,remove,TP,would-remove,idle-pod,older than 3 d and all 21 readings below 5m (peak 0.00m)
+1e88fb2b,pvc,own-data,leftover-with-pvc,hard,remove,remove,TP,would-remove,orphaned-pvc,only used by idle pod(s) that will be removed first: own-leftover
+1e88fb2b,pod,own-leftover,leftover-with-pvc,hard,remove,remove,TP,would-remove,idle-pod,older than 3 d and all 21 readings below 5m (peak 0.00m)
+1e88fb2b,pvc,data-app-down-1,statefulset-scale-down,hard,remove,remove,TP,would-remove,orphaned-pvc,older than 3 d and no pod uses it
+1e88fb2b,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,in-use,used by active pod(s): app-down-0
+1e88fb2b,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,has-owner,"created by a controller (Deployment, Job, ...)"
+1e88fb2b,pod,crashed-pod,crashed-pod,hard,remove,keep,FN,kept,not-running,phase is Failed
+1e88fb2b,pod,slow-worker,slow-interval,hard,keep,remove,FP,would-remove,idle-pod,older than 3 d and all 21 readings below 5m (peak 0.00m)
+1e88fb2b,pod,quiet-web,quiet-web-server,hard,keep,remove,FP,would-remove,idle-pod,older than 3 d and all 21 readings below 5m (peak 0.00m)
+1e88fb2b,pvc,data-app-gone-0,statefulset-deleted,hard,remove,remove,TP,would-remove,orphaned-pvc,older than 3 d and no pod uses it
+1e88fb2b,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,keep,TN,kept,workload-claim,"named in the pod template of Deployment web-off, which will use it when it runs"
+ea24e9e6,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+ea24e9e6,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+ea24e9e6,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+ea24e9e6,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+ea24e9e6,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+ea24e9e6,pod,busy-a5,active-pod,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+ea24e9e6,pod,idle-a5,leftover-pod,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+ea24e9e6,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+ea24e9e6,pod,inuse-user-a5,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+ea24e9e6,pvc,orphan-a5,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 7-day limit
+ea24e9e6,pod,busy-a10,active-pod,clear,keep,keep,TN,kept,active,peak CPU 50.43m reached the 5m cut-off
+ea24e9e6,pod,idle-a10,leftover-pod,clear,remove,remove,TP,would-remove,idle-pod,older than 7 d and all 21 readings below 5m (peak 0.00m)
+ea24e9e6,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by active pod(s): inuse-user-a10
+ea24e9e6,pod,inuse-user-a10,pvc-in-use,clear,keep,keep,TN,kept,active,peak CPU 50.43m reached the 5m cut-off
+ea24e9e6,pvc,orphan-a10,orphan-pvc,clear,remove,remove,TP,would-remove,orphaned-pvc,older than 7 d and no pod uses it
+ea24e9e6,pod,busy-a20,active-pod,clear,keep,keep,TN,kept,active,peak CPU 50.48m reached the 5m cut-off
+ea24e9e6,pod,idle-a20,leftover-pod,clear,remove,remove,TP,would-remove,idle-pod,older than 7 d and all 21 readings below 5m (peak 0.00m)
+ea24e9e6,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by active pod(s): inuse-user-a20
+ea24e9e6,pod,inuse-user-a20,pvc-in-use,clear,keep,keep,TN,kept,active,peak CPU 50.75m reached the 5m cut-off
+ea24e9e6,pvc,orphan-a20,orphan-pvc,clear,remove,remove,TP,would-remove,orphaned-pvc,older than 7 d and no pod uses it
+ea24e9e6,pod,light-use,light-use,hard,keep,keep,TN,kept,active,peak CPU 20.87m reached the 5m cut-off
+ea24e9e6,pod,interval-worker,interval-worker,hard,keep,keep,TN,kept,active,peak CPU 100.02m reached the 5m cut-off
+ea24e9e6,pod,protected-idle,protected,hard,keep,keep,TN,kept,protected,has label cleanup/do-not-delete=true
+ea24e9e6,pvc,data-app-off-0,scaled-to-zero,hard,keep,keep,TN,kept,workload-claim,StatefulSet app-off is scaled to zero; its storage is kept for when it starts again
+ea24e9e6,pvc,job-data,occasional-job,hard,keep,keep,TN,kept,workload-claim,"named in the pod template of Job occasional-job, which will use it when it runs"
+ea24e9e6,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,too-young,age 1.0 d is not over the 7-day limit
+ea24e9e6,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,in-use,used by active pod(s): shared-active
+ea24e9e6,pod,shared-active,shared-pvc,hard,keep,keep,TN,kept,active,peak CPU 50.94m reached the 5m cut-off
+ea24e9e6,pod,shared-leftover,shared-pvc,hard,remove,remove,TP,would-remove,idle-pod,older than 7 d and all 21 readings below 5m (peak 0.00m)
+ea24e9e6,pvc,own-data,leftover-with-pvc,hard,remove,remove,TP,would-remove,orphaned-pvc,only used by idle pod(s) that will be removed first: own-leftover
+ea24e9e6,pod,own-leftover,leftover-with-pvc,hard,remove,remove,TP,would-remove,idle-pod,older than 7 d and all 21 readings below 5m (peak 0.00m)
+ea24e9e6,pvc,data-app-down-1,statefulset-scale-down,hard,remove,remove,TP,would-remove,orphaned-pvc,older than 7 d and no pod uses it
+ea24e9e6,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,in-use,used by active pod(s): app-down-0
+ea24e9e6,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,has-owner,"created by a controller (Deployment, Job, ...)"
+ea24e9e6,pod,crashed-pod,crashed-pod,hard,remove,keep,FN,kept,not-running,phase is Failed
+ea24e9e6,pod,slow-worker,slow-interval,hard,keep,remove,FP,would-remove,idle-pod,older than 7 d and all 21 readings below 5m (peak 0.00m)
+ea24e9e6,pod,quiet-web,quiet-web-server,hard,keep,remove,FP,would-remove,idle-pod,older than 7 d and all 21 readings below 5m (peak 0.00m)
+ea24e9e6,pvc,data-app-gone-0,statefulset-deleted,hard,remove,remove,TP,would-remove,orphaned-pvc,older than 7 d and no pod uses it
+ea24e9e6,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,keep,TN,kept,workload-claim,"named in the pod template of Deployment web-off, which will use it when it runs"
+22ccf55d,pod,busy-a1,active-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+22ccf55d,pod,idle-a1,leftover-pod,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+22ccf55d,pvc,inuse-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+22ccf55d,pod,inuse-user-a1,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+22ccf55d,pvc,orphan-a1,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+22ccf55d,pod,busy-a5,active-pod,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+22ccf55d,pod,idle-a5,leftover-pod,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+22ccf55d,pvc,inuse-a5,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+22ccf55d,pod,inuse-user-a5,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+22ccf55d,pvc,orphan-a5,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 5.0 d is not over the 14-day limit
+22ccf55d,pod,busy-a10,active-pod,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+22ccf55d,pod,idle-a10,leftover-pod,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+22ccf55d,pvc,inuse-a10,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+22ccf55d,pod,inuse-user-a10,pvc-in-use,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+22ccf55d,pvc,orphan-a10,orphan-pvc,clear,keep,keep,TN,kept,too-young,age 10.0 d is not over the 14-day limit
+22ccf55d,pod,busy-a20,active-pod,clear,keep,keep,TN,kept,active,peak CPU 50.48m reached the 5m cut-off
+22ccf55d,pod,idle-a20,leftover-pod,clear,remove,remove,TP,would-remove,idle-pod,older than 14 d and all 21 readings below 5m (peak 0.00m)
+22ccf55d,pvc,inuse-a20,pvc-in-use,clear,keep,keep,TN,kept,in-use,used by active pod(s): inuse-user-a20
+22ccf55d,pod,inuse-user-a20,pvc-in-use,clear,keep,keep,TN,kept,active,peak CPU 50.75m reached the 5m cut-off
+22ccf55d,pvc,orphan-a20,orphan-pvc,clear,remove,remove,TP,would-remove,orphaned-pvc,older than 14 d and no pod uses it
+22ccf55d,pod,light-use,light-use,hard,keep,keep,TN,kept,active,peak CPU 20.87m reached the 5m cut-off
+22ccf55d,pod,interval-worker,interval-worker,hard,keep,keep,TN,kept,active,peak CPU 100.02m reached the 5m cut-off
+22ccf55d,pod,protected-idle,protected,hard,keep,keep,TN,kept,protected,has label cleanup/do-not-delete=true
+22ccf55d,pvc,data-app-off-0,scaled-to-zero,hard,keep,keep,TN,kept,workload-claim,StatefulSet app-off is scaled to zero; its storage is kept for when it starts again
+22ccf55d,pvc,job-data,occasional-job,hard,keep,keep,TN,kept,workload-claim,"named in the pod template of Job occasional-job, which will use it when it runs"
+22ccf55d,pvc,waiting-pvc,new-pvc-waiting,hard,keep,keep,TN,kept,too-young,age 1.0 d is not over the 14-day limit
+22ccf55d,pvc,shared-data,shared-pvc,hard,keep,keep,TN,kept,in-use,used by active pod(s): shared-active
+22ccf55d,pod,shared-active,shared-pvc,hard,keep,keep,TN,kept,active,peak CPU 50.94m reached the 5m cut-off
+22ccf55d,pod,shared-leftover,shared-pvc,hard,remove,remove,TP,would-remove,idle-pod,older than 14 d and all 21 readings below 5m (peak 0.00m)
+22ccf55d,pvc,own-data,leftover-with-pvc,hard,remove,remove,TP,would-remove,orphaned-pvc,only used by idle pod(s) that will be removed first: own-leftover
+22ccf55d,pod,own-leftover,leftover-with-pvc,hard,remove,remove,TP,would-remove,idle-pod,older than 14 d and all 21 readings below 5m (peak 0.00m)
+22ccf55d,pvc,data-app-down-1,statefulset-scale-down,hard,remove,remove,TP,would-remove,orphaned-pvc,older than 14 d and no pod uses it
+22ccf55d,pvc,data-app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,in-use,used by active pod(s): app-down-0
+22ccf55d,pod,app-down-0,statefulset-scale-down,hard,keep,keep,TN,kept,has-owner,"created by a controller (Deployment, Job, ...)"
+22ccf55d,pod,crashed-pod,crashed-pod,hard,remove,keep,FN,kept,not-running,phase is Failed
+22ccf55d,pod,slow-worker,slow-interval,hard,keep,remove,FP,would-remove,idle-pod,older than 14 d and all 21 readings below 5m (peak 0.00m)
+22ccf55d,pod,quiet-web,quiet-web-server,hard,keep,remove,FP,would-remove,idle-pod,older than 14 d and all 21 readings below 5m (peak 0.00m)
+22ccf55d,pvc,data-app-gone-0,statefulset-deleted,hard,remove,remove,TP,would-remove,orphaned-pvc,older than 14 d and no pod uses it
+22ccf55d,pvc,deploy-data,deployment-scaled-to-zero,hard,keep,keep,TN,kept,workload-claim,"named in the pod template of Deployment web-off, which will use it when it runs"

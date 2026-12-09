@@ -1,0 +1,25 @@
+# Settings for one run of the cleanup tool (Layer 1 - Input Layer)
+
+time_limit_days: 7            # 3, 7 or 14
+cpu_cutoff_millicores: 5      # a pod is inactive only if EVERY reading is below this
+watch_period_minutes: 10      # CPU readings are spread over this period
+readings: 21                # one reading every 30 s over 10 min (catches pods that work at intervals)
+mode: test-only               # test-only (remove nothing) or delete
+rules: extended               # extended = this tool; pattern = base-paper Garbage Collection baseline
+
+protected_namespaces: [kube-system, kube-public, kube-node-lease]
+protect_label: cleanup/do-not-delete   # label value "true" = never removed
+
+namespaces: [cleanup-test]    # only look here; remove this line to scan all namespaces
+
+# Experiment only: real creation dates cannot be changed, so test resources
+# carry their simulated age in this label.
+use_simulated_age: true
+simulated_age_label: cleanup-test/age-days
+
+delete_wait_seconds: 120
+log_file: decision_log.csv
+cluster_name: local
+
+# Experiment only: command run just before deletions (hard case: resource used just before removal)
+# pre_delete_hook: python -m testbed late-arrival --context kind-cleanup-test
